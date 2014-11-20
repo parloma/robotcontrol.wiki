@@ -7,7 +7,7 @@ To reach this result we decided to develop it using low-cost prototyping technol
 
 First of all you have to access to a 3d printer (or a 3d printing service). Choose materials (we advise you to use PLA for the entire hand except for some parts). 
 
-![InMoov Hand and Parloma Hand](https://raw.githubusercontent.com/parloma/release/media/media/Maniaconfronto.jpg)
+![InMoov Hand and Parloma Hand](wiki/media/Maniaconfronto.jpg)
 
 ## 3D Printed parts
 Few advises for 3D printed parts. You should print them in PLA (nylon ones will be specified on the filename). It is a good choice to print at 60-70mm/s with the heated bed at 70°C. PLA Nozzle temperature depends on the nozzle diameter and the material quality. 
@@ -20,7 +20,7 @@ You should have at list these tools to correctly approach to the assembly of the
 * Multipurpose Pliers
 * Swiss Boxcutter
 
-![Tools](https://raw.githubusercontent.com/parloma/release/media/media/AttrezziMateriali.jpg)
+![Tools](wiki/media/AttrezziMateriali.jpg)
 
 ## Fingers assembly
 For finger assembly we recommend to take a look to the InMoov tutorials (Fingers are the same, we took them from InMoov project).
