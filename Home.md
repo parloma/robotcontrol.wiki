@@ -1,4 +1,4 @@
-![Parloma Logo](media/Logoparloma.png)
+![Parloma Logo](wiki/media/Logoparloma.png)
 
 
 
