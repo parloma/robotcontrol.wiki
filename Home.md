@@ -1,4 +1,4 @@
-![Parloma Logo](https://raw.githubusercontent.com/parloma/release/media/media/Logoparloma.png)
+![Parloma Logo](wiki/media/Logoparloma.png)
 
 
 
