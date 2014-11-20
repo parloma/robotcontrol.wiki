@@ -20,7 +20,7 @@ You should have at list these tools to correctly approach to the assembly of the
 * Multipurpose Pliers
 * Swiss Boxcutter
 
-![Tools](media/AttrezziMateriali.jpg)
+![Tools](wiki/media/AttrezziMateriali.jpg)
 
 ## Fingers assembly
 For finger assembly we recommend to take a look to the InMoov tutorials (Fingers are the same, we took them from InMoov project).
