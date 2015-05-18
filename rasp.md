@@ -29,15 +29,14 @@ Automatic login without username/password in text mode:
 
 Add  -a <your-user-name> to the line:
 
-'exec /sbin/getty -8 38400 tty1'
+`exec /sbin/getty -8 38400 tty1`
 
 in file /etc/init/tty1.conf
 
 For example, auto login with user meilin:
 
-exec /sbin/getty -8 38400 tty1 -a meilin
+`exec /sbin/getty -8 38400 tty1 -a parloma`
 
 /etc/init/tty1.conf is the upstart job that runs at the appropriate time to start the terminal session on tty1. Adding the -a option tells getty to call the login program with the -f option to sign that user in, bypassing the user prompt from getty and the password prompt from login.
-
 
 
