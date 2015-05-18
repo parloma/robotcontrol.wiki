@@ -7,7 +7,7 @@ Welcome to the Parloma's wiki! We will explain you how to assemble the Parloma's
 ### Index
 * [The Project](wiki/parloma)
 * [Parloma Hand Set-Up](wiki/hand_instruction)
-* Raspberry Pi Set-Up
+* [Raspberry Pi Set-Up](wiki/rasp)
 * Pc-Kinect tool Set Up
 
 =======
