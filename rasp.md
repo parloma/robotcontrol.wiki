@@ -23,6 +23,21 @@ Note you can use this too, when you want to ssh into your RasPi:
 
 # Raspberry PI 2 - Ubuntu 14.04
 
+### Boot in TextMode (No User Interface)
+
+If you are using lightdm as a login manager it can be prevented from loading by disabling it.
+
+You can use an override:
+
+`sudo bash -c 'echo "manual" >> /etc/init/lightdm.override'`
+And to start lightdm on command:
+
+`sudo start lightdm`
+To restore your system so that lightdm is always started on boot:
+
+`sudo rm /etc/init/lightdm.override`
+
+
 ### Autologin in TextMode
 
 Automatic login without username/password in text mode:
@@ -38,5 +53,4 @@ For example, auto login with user meilin:
 `exec /sbin/getty -8 38400 tty1 -a parloma`
 
 /etc/init/tty1.conf is the upstart job that runs at the appropriate time to start the terminal session on tty1. Adding the -a option tells getty to call the login program with the -f option to sign that user in, bypassing the user prompt from getty and the password prompt from login.
-
 
